@@ -1,0 +1,8 @@
+{
+  "name": "caveman",
+  "version": "1.0.0",
+  "description": "Vendored caveman (explicit /caveman only) and cavecrew skill + agents from JuliusBrussee/caveman, without auto-start hooks.",
+  "author": { "name": "Julius Brussee", "url": "https://github.com/JuliusBrussee" },
+  "repository": "https://github.com/JuliusBrussee/caveman",
+  "license": "MIT"
+}

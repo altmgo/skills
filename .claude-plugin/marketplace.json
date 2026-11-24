@@ -1,0 +1,50 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mgo-skills",
+  "description": "Personal workflow: grill, brainstorm, plan, build with subagents, ship easy-to-review PRs.",
+  "owner": {
+    "name": "mgo"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "Core workflow from obra/superpowers: brainstorming, writing-plans, subagent-driven-development and the skills they call."
+    },
+    {
+      "name": "grilling",
+      "source": "./plugins/grilling",
+      "description": "Relentless design interviews from mattpocock/skills: grill-me, grill-with-docs, grilling, domain-modeling."
+    },
+    {
+      "name": "pr-flow",
+      "source": "./plugins/pr-flow",
+      "description": "PR, CI and merge skills from cursor/plugins cursor-team-kit, including make-pr-easy-to-review."
+    },
+    {
+      "name": "frontend",
+      "source": "./plugins/frontend",
+      "description": "UI verification (control-ui, run-smoke-tests) and TypeScript discipline (typescript-best-practices + principles) from cursor/plugins."
+    },
+    {
+      "name": "ponytail",
+      "source": "./plugins/ponytail",
+      "description": "Lazy senior dev mode from dietrichgebert/ponytail (skills only, no hooks)."
+    },
+    {
+      "name": "caveman",
+      "source": "./plugins/caveman",
+      "description": "On-demand /caveman voice plus cavecrew compressed subagents from JuliusBrussee/caveman (no auto-start hooks)."
+    },
+    {
+      "name": "kotlin-spring",
+      "source": "./plugins/kotlin-spring",
+      "description": "Kotlin + Spring Boot read-path performance rules for JPA/SQL queries."
+    },
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "/ship-feature: the grill-with-docs -> brainstorming -> writing-plans -> subagent-driven-development -> make-pr-easy-to-review handoff."
+    }
+  ]
+}

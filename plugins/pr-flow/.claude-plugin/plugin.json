@@ -1,0 +1,8 @@
+{
+  "name": "pr-flow",
+  "version": "1.0.0",
+  "description": "Vendored from cursor/plugins cursor-team-kit: PR, CI and merge-conflict skills.",
+  "author": { "name": "Cursor", "url": "https://github.com/cursor" },
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT"
+}

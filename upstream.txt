@@ -1,0 +1,46 @@
+# repo                    src_path                                          dest_path
+obra/superpowers          LICENSE                                           plugins/superpowers/LICENSE
+obra/superpowers          skills/brainstorming                              plugins/superpowers/skills/brainstorming
+obra/superpowers          skills/writing-plans                              plugins/superpowers/skills/writing-plans
+obra/superpowers          skills/subagent-driven-development                plugins/superpowers/skills/subagent-driven-development
+obra/superpowers          skills/executing-plans                            plugins/superpowers/skills/executing-plans
+obra/superpowers          skills/using-git-worktrees                        plugins/superpowers/skills/using-git-worktrees
+obra/superpowers          skills/finishing-a-development-branch             plugins/superpowers/skills/finishing-a-development-branch
+obra/superpowers          skills/requesting-code-review                     plugins/superpowers/skills/requesting-code-review
+obra/superpowers          skills/test-driven-development                    plugins/superpowers/skills/test-driven-development
+obra/superpowers          skills/systematic-debugging                       plugins/superpowers/skills/systematic-debugging
+obra/superpowers          skills/verification-before-completion             plugins/superpowers/skills/verification-before-completion
+
+mattpocock/skills         LICENSE                                           plugins/grilling/LICENSE
+mattpocock/skills         skills/productivity/grill-me                      plugins/grilling/skills/grill-me
+mattpocock/skills         skills/engineering/grill-with-docs                plugins/grilling/skills/grill-with-docs
+mattpocock/skills         skills/productivity/grilling                      plugins/grilling/skills/grilling
+mattpocock/skills         skills/engineering/domain-modeling                plugins/grilling/skills/domain-modeling
+
+cursor/plugins            cursor-team-kit/LICENSE                           plugins/pr-flow/LICENSE
+cursor/plugins            cursor-team-kit/skills/make-pr-easy-to-review     plugins/pr-flow/skills/make-pr-easy-to-review
+cursor/plugins            cursor-team-kit/skills/new-branch-and-pr          plugins/pr-flow/skills/new-branch-and-pr
+cursor/plugins            cursor-team-kit/skills/review-and-ship            plugins/pr-flow/skills/review-and-ship
+cursor/plugins            cursor-team-kit/skills/get-pr-comments            plugins/pr-flow/skills/get-pr-comments
+cursor/plugins            cursor-team-kit/skills/fix-ci                     plugins/pr-flow/skills/fix-ci
+cursor/plugins            cursor-team-kit/skills/loop-on-ci                 plugins/pr-flow/skills/loop-on-ci
+cursor/plugins            cursor-team-kit/skills/fix-merge-conflicts        plugins/pr-flow/skills/fix-merge-conflicts
+
+cursor/plugins            cursor-team-kit/LICENSE                           plugins/frontend/LICENSE
+cursor/plugins            harness/pstack/claude-code/LICENSE                plugins/frontend/LICENSE-pstack
+cursor/plugins            cursor-team-kit/skills/control-ui                 plugins/frontend/skills/control-ui
+cursor/plugins            cursor-team-kit/skills/run-smoke-tests            plugins/frontend/skills/run-smoke-tests
+cursor/plugins            harness/pstack/claude-code/skills/typescript-best-practices               plugins/frontend/skills/typescript-best-practices
+cursor/plugins            harness/pstack/claude-code/skills/principle-type-system-discipline        plugins/frontend/skills/principle-type-system-discipline
+cursor/plugins            harness/pstack/claude-code/skills/principle-boundary-discipline           plugins/frontend/skills/principle-boundary-discipline
+
+dietrichgebert/ponytail   LICENSE                                           plugins/ponytail/LICENSE
+dietrichgebert/ponytail   skills/ponytail                                   plugins/ponytail/skills/ponytail
+dietrichgebert/ponytail   skills/ponytail-review                            plugins/ponytail/skills/ponytail-review
+
+JuliusBrussee/caveman     LICENSE                                           plugins/caveman/LICENSE
+JuliusBrussee/caveman     skills/caveman                                    plugins/caveman/skills/caveman
+JuliusBrussee/caveman     skills/cavecrew                                   plugins/caveman/skills/cavecrew
+JuliusBrussee/caveman     agents/cavecrew-investigator.md                   plugins/caveman/agents/cavecrew-investigator.md
+JuliusBrussee/caveman     agents/cavecrew-builder.md                        plugins/caveman/agents/cavecrew-builder.md
+JuliusBrussee/caveman     agents/cavecrew-reviewer.md                       plugins/caveman/agents/cavecrew-reviewer.md

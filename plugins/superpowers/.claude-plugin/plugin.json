@@ -1,0 +1,8 @@
+{
+  "name": "superpowers",
+  "version": "1.0.0",
+  "description": "Vendored subset of obra/superpowers: brainstorming, writing-plans, subagent-driven-development, and the skills they call (executing-plans, using-git-worktrees, finishing-a-development-branch, requesting-code-review, test-driven-development, systematic-debugging, verification-before-completion).",
+  "author": { "name": "Jesse Vincent", "url": "https://github.com/obra" },
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT"
+}

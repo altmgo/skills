@@ -1,0 +1,6 @@
+{
+  "name": "workflow",
+  "version": "1.0.0",
+  "description": "/ship-feature orchestrates grill-with-docs -> brainstorming -> writing-plans -> subagent-driven-development (+ cavecrew) -> make-pr-easy-to-review.",
+  "author": { "name": "mgo" }
+}

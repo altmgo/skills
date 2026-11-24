@@ -1,0 +1,6 @@
+{
+  "name": "kotlin-spring",
+  "version": "1.0.0",
+  "description": "Kotlin + Spring Boot read-path performance: projections, SQL offload, batching, size+1 pagination.",
+  "author": { "name": "mgo" }
+}

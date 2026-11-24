@@ -1,0 +1,8 @@
+{
+  "name": "grilling",
+  "version": "1.0.0",
+  "description": "Vendored from mattpocock/skills: grill-me, grill-with-docs, grilling, domain-modeling.",
+  "author": { "name": "Matt Pocock", "url": "https://github.com/mattpocock" },
+  "repository": "https://github.com/mattpocock/skills",
+  "license": "MIT"
+}

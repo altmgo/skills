@@ -1,0 +1,8 @@
+{
+  "name": "ponytail",
+  "version": "1.0.0",
+  "description": "Vendored ponytail and ponytail-review skills from dietrichgebert/ponytail, without the upstream ledger/webhook hooks.",
+  "author": { "name": "Dietrich Gebert", "url": "https://github.com/DietrichGebert" },
+  "repository": "https://github.com/dietrichgebert/ponytail",
+  "license": "MIT"
+}
